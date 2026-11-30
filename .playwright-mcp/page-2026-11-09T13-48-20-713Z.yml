@@ -1,0 +1,148 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]: 원두 및 커피 최대 10% 할인 번들 구매 혜택
+    - generic [ref=e4]:
+      - navigation [ref=e5]:
+        - list [ref=e6]:
+          - listitem [ref=e7]:
+            - link "쇼핑" [ref=e8] [cursor=pointer]:
+              - /url: "#BBC-03"
+          - listitem [ref=e9]:
+            - link "베스트셀러" [ref=e10] [cursor=pointer]:
+              - /url: "#BBC-04"
+          - listitem [ref=e11]:
+            - link "카페" [ref=e12] [cursor=pointer]:
+              - /url: "#BBC-08"
+          - listitem [ref=e13]:
+            - link "블로그" [ref=e14] [cursor=pointer]:
+              - /url: "#BBC-05"
+      - heading [level=1] [ref=e15]:
+        - link [ref=e16] [cursor=pointer]:
+          - /url: "#BBC-02"
+          - img "BLUE BOTTLE COFFEE" [ref=e17]
+      - generic [ref=e19]:
+        - img "검색 아이콘" [ref=e20]
+        - img "회원 아이콘" [ref=e21]
+        - img "장바구니 아이콘" [ref=e22]
+  - main [ref=e23]:
+    - generic [ref=e26]:
+      - generic [ref=e27]:
+        - generic [ref=e28]: BLUE BOTTLE COFFEE
+        - heading "시그니처" [level=2] [ref=e29]
+        - heading "블렌드" [level=2] [ref=e30]
+        - paragraph [ref=e31]: 블루보틀을 대표하는 원두를 만나보세요.
+        - link "자세히 보기" [ref=e32] [cursor=pointer]:
+          - /url: "#BBC-04"
+      - img "푸른 원두 봉투와 커피, 시그니처 블렌드" [ref=e33]
+    - generic [ref=e36]:
+      - generic [ref=e37]:
+        - heading "새롭게 만나는 블루보틀" [level=2] [ref=e38]
+        - generic [ref=e39]: NEW COLLECTION
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - img "비욘드 아라비카 블렌드" [ref=e42]
+          - heading "비욘드 아라비카 블렌드" [level=3] [ref=e43]
+          - paragraph [ref=e44]: 새로운 종이 담고 있는 가능성
+        - generic [ref=e45]:
+          - img "새로운 싱글 오리진" [ref=e46]
+          - heading "새로운 싱글 오리진" [level=3] [ref=e47]
+          - paragraph [ref=e48]: 브라질 FAF 세라 도 시가노 주앙 해밀턴
+        - generic [ref=e49]:
+          - img "데이오프 텀블러" [ref=e50]
+          - heading "데이오프 텀블러" [level=3] [ref=e51]
+          - paragraph [ref=e52]: 미니멀한 디자인과 실용적인 기능
+    - generic [ref=e55]:
+      - generic [ref=e56]:
+        - heading "인기 상품" [level=2] [ref=e57]
+        - link "전체 보기 →" [ref=e58] [cursor=pointer]:
+          - /url: https://kr.bluebottlecoffee.com/
+      - generic [ref=e59]:
+        - generic [ref=e60]:
+          - img "벨라 도노반" [ref=e61]
+          - paragraph [ref=e62]: 블렌드
+          - heading "벨라 도노반" [level=3] [ref=e63]
+        - generic [ref=e64]:
+          - img "브렉퍼스트 세트" [ref=e65]
+          - paragraph [ref=e66]: 컵과 머그
+          - heading "브렉퍼스트 세트" [level=3] [ref=e67]
+        - generic [ref=e68]:
+          - img "에센셜리스트 머그 (300ml)" [ref=e69]
+          - paragraph [ref=e70]: 컵과 머그
+          - heading "에센셜리스트 머그 (300ml)" [level=3] [ref=e71]
+        - generic [ref=e72]:
+          - img "크래프트 인스턴트 커피 에스프레소 싱글 서브 & 에센셜리스트 머그 세트" [ref=e73]
+          - paragraph [ref=e74]: 커피 세트
+          - heading "크래프트 인스턴트 커피 에스프레소 싱글 서브 & 에센셜리스트 머그 세트" [level=3] [ref=e75]
+    - generic [ref=e78]:
+      - img "하사미 포셀린 머그와 커피" [ref=e79]
+      - generic [ref=e80]:
+        - text: FOR YOUR COFFEE MOMENT
+        - heading "하사미" [level=2] [ref=e81]
+        - heading "포셀린 머그" [level=2] [ref=e82]
+        - paragraph [ref=e83]: 많은 사랑을 받았던 하사미 포셀린 머그를
+        - paragraph [ref=e84]: 한정 수량으로 만나보세요.
+        - link "선물 세트 보기 →" [ref=e85] [cursor=pointer]:
+          - /url: "#BBC-07"
+    - generic [ref=e88]:
+      - generic [ref=e89]:
+        - generic [ref=e90]:
+          - text: 온라인 스토어 단독
+          - heading "푸어 오버 키트를" [level=2] [ref=e91]
+          - heading "만나보세요" [level=2] [ref=e92]
+          - paragraph [ref=e93]: 집에서도 한 잔의 커피를 정성스럽게.
+          - link "푸어 오버 키트 보기 →" [ref=e94] [cursor=pointer]:
+            - /url: https://kr.bluebottlecoffee.com/
+        - img "드리퍼와 카라페를 사용한 커피 테이블" [ref=e95]
+      - generic [ref=e96]:
+        - generic [ref=e97]:
+          - img "커피 드리퍼" [ref=e98]
+          - heading "커피 드리퍼" [level=3] [ref=e99]
+          - paragraph [ref=e100]: 최상의 푸어 오버를 위한 정교한 디자인
+        - generic [ref=e101]:
+          - img "커피 카라페" [ref=e102]
+          - heading "커피 카라페" [level=3] [ref=e103]
+          - paragraph [ref=e104]: 드리퍼와 함께 편리하게 사용하는 사이즈
+        - generic [ref=e105]:
+          - img "커피 필터" [ref=e106]
+          - heading "커피 필터" [level=3] [ref=e107]
+          - paragraph [ref=e108]: 블루보틀의 노하우를 담은 독창적 디자인
+    - generic [ref=e111]:
+      - generic [ref=e112]:
+        - heading "소중한 분들을 위한 선물 세트" [level=2] [ref=e113]
+        - generic [ref=e114]: GIFT COLLECTION
+      - generic [ref=e115]:
+        - img "블루보틀 선물 세트의 테이블웨어와 커피" [ref=e116]
+        - generic [ref=e117]:
+          - heading "커피를 즐기는" [level=3] [ref=e118]
+          - heading "특별한 순간을 선물하세요." [level=3] [ref=e119]
+          - generic [ref=e120]:
+            - heading "브렉퍼스트 세트" [level=3] [ref=e121]
+            - paragraph [ref=e122]: 아침을 위한 테이블웨어 세트
+          - generic [ref=e123]:
+            - heading "앳 홈 클래식 세트" [level=3] [ref=e124]
+            - paragraph [ref=e125]: 매일의 커피 리추얼을 위한 세트
+          - generic [ref=e126]:
+            - heading "더블월 써모 글라스 세트" [level=3] [ref=e127]
+            - paragraph [ref=e128]: 아이스 음료를 위한 유리잔 세트
+          - link "선물 세트 보기 →" [ref=e129] [cursor=pointer]:
+            - /url: https://kr.bluebottlecoffee.com/
+    - generic [ref=e132]:
+      - generic [ref=e133]:
+        - heading "가까운 블루보틀 카페를 확인해보세요" [level=2] [ref=e134]
+        - generic [ref=e135]: OUR CAFES
+      - generic [ref=e136]:
+        - generic [ref=e137]:
+          - img "블루보틀 커피 트럭 김포" [ref=e138]
+          - heading "블루보틀 커피 트럭 김포" [level=3] [ref=e139]
+          - link "카페 알아보기 →" [ref=e140] [cursor=pointer]:
+            - /url: https://kr.bluebottlecoffee.com/
+        - generic [ref=e141]:
+          - img "블루보틀 대구 신세계 팝업 카페" [ref=e142]
+          - heading "블루보틀 대구 신세계 팝업 카페" [level=3] [ref=e143]
+          - link "카페 알아보기 →" [ref=e144] [cursor=pointer]:
+            - /url: https://kr.bluebottlecoffee.com/
+        - generic [ref=e145]:
+          - img "블루보틀 원그로브 카페" [ref=e146]
+          - heading "블루보틀 원그로브 카페" [level=3] [ref=e147]
+          - link "카페 알아보기 →" [ref=e148] [cursor=pointer]:
+            - /url: https://kr.bluebottlecoffee.com/

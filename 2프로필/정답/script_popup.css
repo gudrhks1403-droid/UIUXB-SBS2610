@@ -1,0 +1,36 @@
+/* 팝업은 처음에는 보이지 않습니다. */
+.popup {
+  display: none;
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 1440px;
+  height: 1000px;
+  max-width: calc(100% - 32px);
+  max-height: calc(100dvh - 32px);
+  background-color: #fff;
+  border: 1px solid #333;
+  z-index: 1000;
+}
+
+/* active 클래스가 추가되면 팝업이 나타납니다. */
+.popup.active {
+  display: block;
+}
+
+.popup-close {
+  position: absolute;
+  top: 28px;
+  right: 30px;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.popup-close img {
+  display: block;
+}

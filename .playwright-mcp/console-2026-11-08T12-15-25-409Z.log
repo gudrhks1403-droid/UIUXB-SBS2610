@@ -1,0 +1,4 @@
+[    1507ms] [WARNING] In a sandboxed environment, addEventListener may not behave as expected. @ https://kr.bluebottlecoffee.com/cdn/wpm/s43600932w1bbca933p2f8a9c65m024fd2f2m.js:0
+[    1520ms] [WARNING] In a sandboxed environment, addEventListener may not behave as expected. @ https://kr.bluebottlecoffee.com/cdn/wpm/s43600932w1bbca933p2f8a9c65m024fd2f2m.js:0
+[    3044ms] [INFO] pageView @ https://kr.bluebottlecoffee.com/web-pixels@43600932w1bbca933p2f8a9c65m024fd2f2/custom/web-pixel-36733181@2/sandbox/modern/:24
+[    3050ms] [INFO] pageView naver @ https://kr.bluebottlecoffee.com/web-pixels@43600932w1bbca933p2f8a9c65m024fd2f2/custom/web-pixel-38568189@25/sandbox/modern/:32

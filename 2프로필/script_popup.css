@@ -1,0 +1,71 @@
+﻿/*
+문제 2. 피그마 시안4의 popup 모양을 만드세요.
+아래 선택자 안에 속성을 작성하세요.
+기본 숨김은 실습 중 빈 팝업이 페이지에 노출되지 않도록 제공되어 있습니다.
+
+.popup 작성 순서
+1. position을 fixed로 지정하여 화면을 기준으로 배치합니다.
+2. left와 top을 각각 50%로 지정합니다.
+3. transform에 translate(-50%, -50%)를 지정하여 가운데로 맞춥니다.
+4. width는 1440px, height는 1000px로 지정합니다.
+5. 작은 화면에서는 넘치지 않도록 최대 너비와 최대 높이를 지정합니다.
+   힌트: max-width는 calc(100% - 32px), max-height는 calc(100dvh - 32px)
+6. 배경색은 흰색, 테두리는 1px 실선 #333으로 지정합니다.
+7. 다른 내용보다 앞에 보이도록 z-index를 1000으로 지정합니다.
+
+.popup.active 작성 순서
+- active가 추가되면 보이도록 display 값을 block으로 지정합니다.
+- .popup.active는 두 클래스를 함께 가진 요소입니다. 중간에 공백을 넣지 마세요.
+
+.popup-close 작성 순서
+1. position을 absolute로 지정하여 팝업 안에 배치합니다.
+2. 위에서 28px, 오른쪽에서 30px 떨어뜨립니다.
+3. 너비와 높이는 각각 24px로 지정합니다.
+4. padding과 border를 0으로 지정하고 배경은 transparent로 지정합니다.
+5. 마우스 커서는 pointer로 지정합니다.
+
+.popup-close img 작성 순서
+- display를 block으로 지정합니다. 이미지 크기는 HTML에 준비되어 있습니다.
+
+확인: 문제 3까지 완성하면 흰색 팝업, 얇은 테두리, 오른쪽 위 X가 보여야 합니다.
+*/
+
+.popup {
+  /* 기본 제공: 처음에는 숨깁니다. 아래에 나머지 속성을 작성하세요. */
+  display: none;
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 1440px;
+  height: 1000px;
+  max-width: calc(100% - 32px);
+  max-height: calc(100dvh - 32px);
+  background-color: #fff;
+  border: 1px solid #333;
+  z-index: 1000;
+}
+
+
+.popup.active {
+  /* 팝업이 나타나는 속성을 작성하세요. */
+display: block;
+}
+
+.popup-close {
+  /* 닫기 버튼의 위치와 모양을 작성하세요. */
+ position: absolute;
+  top: 28px;
+  right: 30px;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.popup-close img {
+  /* 이미지의 표시 방식을 작성하세요. */
+  display: block;
+}

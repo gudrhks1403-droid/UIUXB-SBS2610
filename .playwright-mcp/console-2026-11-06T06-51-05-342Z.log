@@ -1,0 +1,14 @@
+[    5388ms] [ERROR] Executing inline event handler violates the following Content Security Policy directive 'script-src 'nonce-IbTBkkYv4G-olkYg6Hz0pQ' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:'. Note that 'unsafe-inline' is ignored if either a hash or nonce value is present in the source list. The action has been blocked. @ https://www.google.com/search?gs_ssp=eJzj4tLP1TcwLjA0KkxRYDRgdGDw4nm9Y8rrxSteb97ytrsBAJNEDIo&q=%EB%B8%94%EB%A3%A8%EB%B3%B4%ED%8B%80&oq=%EB%B8%94%EB%A3%A8%EB%B3%B4%ED%8B%80&gs_lcrp=EgZjaHJvbWUqEwgBEC4YgwEYxwEYsQMY0QMYgAQyEAgAEAAYgwEY4wIYsQMYgAQyEwgBEC4YgwEYxwEYsQMY0QMYgAQyBwgCEAAYgAQyBwgDEAAYgAQyBwgEEAAYgAQyBwgFEAAYgAQyBggGEEUYPTIGCAcQRRg90gEIMzQ2NGowajKoAgCwAgA&sourceid=chrome&ie=UTF-8:0
+[    7330ms] [LOG] swiper-pagination-bullet @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    7330ms] [LOG] index 0 @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    7330ms] [LOG] swiper-pagination-bullet @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    7330ms] [LOG] index 1 @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    7330ms] [LOG] swiper-pagination-bullet @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    7330ms] [LOG] index 2 @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    7331ms] [LOG] {loop: true} @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:0
+[    7416ms] [LOG] bootstap @ https://cdn.shopify.com/extensions/01a1ac05-1cb1-7a7e-a63c-8fdf8c5dad8b/gift-box-builder-1-514/assets/easy-bundle-min.js:0
+[    7519ms] [LOG] ChannelIO script loaded with plugin key: 4a7023e0-203e-430b-bd7e-cf76617bfc5d @ https://kr.bluebottlecoffee.com/?srsltid=AYCX9vJ-Dpk123mtKGUKU7CSuIrxJikGyGg2OIuRxIEl1nV0My8xiVuX:5560
+[    7585ms] [WARNING] In a sandboxed environment, addEventListener may not behave as expected. @ https://kr.bluebottlecoffee.com/cdn/wpm/sb8a4071cw5df52f02p06561c06md4694b52m.js:0
+[    7631ms] [WARNING] In a sandboxed environment, addEventListener may not behave as expected. @ https://kr.bluebottlecoffee.com/cdn/wpm/sb8a4071cw5df52f02p06561c06md4694b52m.js:0
+[    9058ms] [INFO] pageView @ https://kr.bluebottlecoffee.com/web-pixels@b8a4071cw5df52f02p06561c06md4694b52/custom/web-pixel-36733181@2/sandbox/modern/?srsltid=AYCX9vJ-Dpk123mtKGUKU7CSuIrxJikGyGg2OIuRxIEl1nV0My8xiVuX:24
+[    9063ms] [INFO] pageView naver @ https://kr.bluebottlecoffee.com/web-pixels@b8a4071cw5df52f02p06561c06md4694b52/custom/web-pixel-38568189@25/sandbox/modern/?srsltid=AYCX9vJ-Dpk123mtKGUKU7CSuIrxJikGyGg2OIuRxIEl1nV0My8xiVuX:32

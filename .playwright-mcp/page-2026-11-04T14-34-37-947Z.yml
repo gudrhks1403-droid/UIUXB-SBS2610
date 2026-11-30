@@ -1,0 +1,17 @@
+- generic [ref=f19e1]:
+  - generic [ref=f19e2]: 35,000원 이상 구매 시 무료 배송 (제주도 별도)
+  - banner [ref=f19e3]:
+    - generic [ref=f19e4]:
+      - list [ref=f19e6]:
+        - listitem [ref=f19e7]: 쇼핑
+        - listitem [ref=f19e8]: 베스트셀러
+        - listitem [ref=f19e9]: 카페
+        - listitem [ref=f19e10]: 블로그
+      - img "블루보틀 커피" [ref=f19e12]
+      - generic [ref=f19e13]:
+        - img "검색" [ref=f19e14]
+        - img "계정" [ref=f19e15]
+        - img "카트" [ref=f19e16]
+  - main [ref=f19e17]:
+    - img "2026 홀리데이 컬렉션" [ref=f19e18]
+  - contentinfo [ref=f19e19]: 하단

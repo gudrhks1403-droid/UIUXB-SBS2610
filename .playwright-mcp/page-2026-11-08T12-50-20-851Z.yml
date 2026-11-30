@@ -1,0 +1,54 @@
+- generic [active] [ref=f5e1]:
+  - generic [ref=f5e2]: 35,000원 이상 구매 시 무료 배송 (제주도 별도)
+  - banner [ref=f5e3]:
+    - generic [ref=f5e4]:
+      - list [ref=f5e6]:
+        - listitem [ref=f5e7]: 쇼핑
+        - listitem [ref=f5e8]: 베스트셀러
+        - listitem [ref=f5e9]: 카페
+        - listitem [ref=f5e10]: 블로그
+      - img "블루보틀 커피" [ref=f5e12]
+      - generic [ref=f5e13]:
+        - img "검색" [ref=f5e14]
+        - img "계정" [ref=f5e15]
+        - img "카트" [ref=f5e16]
+  - main [ref=f5e17]:
+    - img "2026 홀리데이 컬렉션" [ref=f5e18]
+    - list [ref=f5e21]:
+      - listitem [ref=f5e22]:
+        - link [ref=f5e23] [cursor=pointer]:
+          - /url: ""
+          - generic [ref=f5e24]:
+            - strong [ref=f5e25]: 윈터 블렌드
+            - paragraph [ref=f5e26]: 추운 계절을 밝혀주는 포근한 블렌드
+          - img "윈터 블렌드" [ref=f5e27]
+      - listitem [ref=f5e28]:
+        - link [ref=f5e29] [cursor=pointer]:
+          - /url: ""
+          - generic [ref=f5e30]:
+            - strong [ref=f5e31]: 홀리데이 머그
+            - paragraph [ref=f5e32]: 마츠 그린 컬러가 더해진 시즌 머그
+          - img "홀리데이 머그" [ref=f5e33]
+      - listitem [ref=f5e34]:
+        - link [ref=f5e35] [cursor=pointer]:
+          - /url: ""
+          - generic [ref=f5e36]:
+            - strong [ref=f5e37]: 카터 무브 머그
+            - paragraph [ref=f5e38]: 겨울빛을 머금은 스모크 그린 텀블러
+          - img "카터 무브 머그" [ref=f5e39]
+    - img "RITUALS OF WELCOME" [ref=f5e41]
+    - generic [ref=f5e43]:
+      - img "푸어오버" [ref=f5e44]
+      - generic [ref=f5e45]:
+        - heading "온라인 스토어 단독 푸어 오버 키트를 만나보세요" [level=2] [ref=f5e46]: 온라인 스토어 단독푸어 오버 키트를 만나보세요
+        - list [ref=f5e47]:
+          - listitem [ref=f5e48]:
+            - heading "커피 드리퍼" [level=3] [ref=f5e49]
+            - paragraph [ref=f5e50]: 최상의 푸어 오버를 위해 탄생한 정교한 디자인과 기능
+          - listitem [ref=f5e51]:
+            - heading "커피 카라페" [level=3] [ref=f5e52]
+            - paragraph [ref=f5e53]: 드리퍼와 함께 편리하게 사용할 수 있는 디자인과 사이즈
+          - listitem [ref=f5e54]:
+            - heading "커피 필터" [level=3] [ref=f5e55]
+            - paragraph [ref=f5e56]: 블루보틀의 노하우를 담은 독창적 디자인의 필터
+  - contentinfo [ref=f5e57]: 하단

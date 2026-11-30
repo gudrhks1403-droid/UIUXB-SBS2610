@@ -1,0 +1,54 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: 35,000원 이상 구매 시 무료 배송 (제주도 별도)
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - list [ref=e6]:
+        - listitem [ref=e7]: 쇼핑
+        - listitem [ref=e8]: 베스트셀러
+        - listitem [ref=e9]: 카페
+        - listitem [ref=e10]: 블로그
+      - img "블루보틀 커피" [ref=e12]
+      - generic [ref=e13]:
+        - img "검색" [ref=e14]
+        - img "계정" [ref=e15]
+        - img "카트" [ref=e16]
+  - main [ref=e17]:
+    - img "2026 홀리데이 컬렉션" [ref=e18]
+    - list [ref=e21]:
+      - listitem [ref=e22]:
+        - link [ref=e23] [cursor=pointer]:
+          - /url: ""
+          - generic [ref=e24]:
+            - strong [ref=e25]: 윈터 블렌드
+            - paragraph [ref=e26]: 추운 계절을 밝혀주는 포근한 블렌드
+          - img "윈터 블렌드" [ref=e27]
+      - listitem [ref=e28]:
+        - link [ref=e29] [cursor=pointer]:
+          - /url: ""
+          - generic [ref=e30]:
+            - strong [ref=e31]: 홀리데이 머그
+            - paragraph [ref=e32]: 마츠 그린 컬러가 더해진 시즌 머그
+          - img "홀리데이 머그" [ref=e33]
+      - listitem [ref=e34]:
+        - link [ref=e35] [cursor=pointer]:
+          - /url: ""
+          - generic [ref=e36]:
+            - strong [ref=e37]: 카터 무브 머그
+            - paragraph [ref=e38]: 겨울빛을 머금은 스모크 그린 텀블러
+          - img "카터 무브 머그" [ref=e39]
+    - img "RITUALS OF WELCOME" [ref=e41]
+    - generic [ref=e43]:
+      - img "푸어오버" [ref=e44]
+      - generic [ref=e45]:
+        - heading "온라인 스토어 단독 푸어 오버 키트를 만나보세요" [level=2] [ref=e46]: 온라인 스토어 단독푸어 오버 키트를 만나보세요
+        - list [ref=e47]:
+          - listitem [ref=e48]:
+            - heading "커피 드리퍼" [level=3] [ref=e49]
+            - paragraph [ref=e50]: 최상의 푸어 오버를 위해 탄생한 정교한 디자인과 기능
+          - listitem [ref=e51]:
+            - heading "커피 카라페" [level=3] [ref=e52]
+            - paragraph [ref=e53]: 드리퍼와 함께 편리하게 사용할 수 있는 디자인과 사이즈
+          - listitem [ref=e54]:
+            - heading "커피 필터" [level=3] [ref=e55]
+            - paragraph [ref=e56]: 블루보틀의 노하우를 담은 독창적 디자인의 필터
+  - contentinfo [ref=e57]: 하단

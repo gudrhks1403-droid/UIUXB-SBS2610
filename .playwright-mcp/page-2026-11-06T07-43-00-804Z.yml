@@ -1,0 +1,275 @@
+- generic [active] [ref=f65e1]:
+  - link "콘텐츠로 건너뛰기" [ref=f65e2] [cursor=pointer]:
+    - /url: "#MainContent"
+  - generic [ref=f65e6]:
+    - group "1 / 3" [ref=f65e7]:
+      - link "2026 블루보틀 홀리데이 컬렉션 런칭" [ref=f65e8] [cursor=pointer]:
+        - /url: /collections/2026-bluebottle-holiday-collection
+        - paragraph [ref=f65e10]:
+          - generic [ref=f65e11]: 2026 블루보틀 홀리데이 컬렉션 런칭
+    - group "2 / 3" [ref=f65e12]:
+      - link "5만원 이상 구매 시 홀리데이 기프트 백 증정 (11/2-15)" [ref=f65e13] [cursor=pointer]:
+        - /url: /collections/2026-bluebottle-holiday-collection
+        - paragraph [ref=f65e15]:
+          - generic [ref=f65e16]: 5만원 이상 구매 시 홀리데이 기프트 백 증정 (11/2-15)
+    - group "3 / 3" [ref=f65e17]:
+      - link "35,000원 이상 구매 시 무료 배송 (제주도 별도)" [ref=f65e18] [cursor=pointer]:
+        - /url: /collections/bestsellers
+        - paragraph [ref=f65e20]:
+          - generic [ref=f65e21]: 35,000원 이상 구매 시 무료 배송 (제주도 별도)
+  - banner [ref=f65e24]:
+    - group [ref=f65e26]:
+      - button "메뉴" [ref=f65e27]:
+        - list [ref=f65e28]:
+          - listitem [ref=f65e29] [cursor=pointer]: 쇼핑
+          - listitem [ref=f65e30] [cursor=pointer]:
+            - link "홀리데이" [ref=f65e31]:
+              - /url: /collections/2026-bluebottle-holiday-collection
+          - listitem [ref=f65e32] [cursor=pointer]:
+            - link "베스트셀러" [ref=f65e33]:
+              - /url: /collections/bestsellers
+          - listitem [ref=f65e34] [cursor=pointer]:
+            - link "카페" [ref=f65e35]:
+              - /url: /pages/cafe-list
+          - listitem [ref=f65e36] [cursor=pointer]:
+            - link "블로그" [ref=f65e37]:
+              - /url: /pages/coffee-lab
+    - heading [level=1] [ref=f65e38]:
+      - link [ref=f65e39] [cursor=pointer]:
+        - /url: /
+    - generic [ref=f65e43]:
+      - group [ref=f65e45]:
+        - button "검색" [ref=f65e46] [cursor=pointer]
+      - group [ref=f65e52]:
+        - button "검색" [ref=f65e53] [cursor=pointer]
+      - link "카트" [ref=f65e59] [cursor=pointer]:
+        - /url: /cart
+  - main [ref=f65e68]:
+    - generic [ref=f65e72]:
+      - generic [ref=f65e73]:
+        - group "1 / 2" [ref=f65e74]:
+          - generic [ref=f65e76]:
+            - img "2026 홀리데이 컬렉션" [ref=f65e80]
+            - generic [ref=f65e81]:
+              - generic [ref=f65e82]: 2026 홀리데이 컬렉션
+              - generic [ref=f65e83]: 커피 한 잔으로 전하는 따뜻한 환대의 마음
+              - link "자세히 보기" [ref=f65e85] [cursor=pointer]:
+                - /url: /collections/2026-bluebottle-holiday-collection
+        - group "2 / 2":
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - img "시그니처 블렌드"
+              - generic:
+                - generic: 시그니처 블렌드
+                - generic: 블루보틀을 대표하는 원두를 만나보세요
+                - generic:
+                  - link "자세히 보기":
+                    - /url: /collections/blends
+      - generic:
+        - button "Previous slide" [ref=f65e86] [cursor=pointer]
+        - button "Next slide" [ref=f65e89] [cursor=pointer]
+      - generic [ref=f65e92]:
+        - generic [ref=f65e93] [cursor=pointer]: "01"
+        - generic [ref=f65e94] [cursor=pointer]: "02"
+    - generic [ref=f65e98]:
+      - generic [ref=f65e99]:
+        - group "1 / 7" [ref=f65e100]:
+          - link [ref=f65e103] [cursor=pointer]:
+            - /url: /products/2026-blue-bottle-coffee-holiday-winter-blend
+            - generic [ref=f65e104]:
+              - strong [ref=f65e105]: 윈터 블렌드
+              - paragraph [ref=f65e106]: 추운 계절을 밝혀주는 포근한 블렌드
+            - img "윈터 블렌드" [ref=f65e108]
+        - group "2 / 7" [ref=f65e109]:
+          - link [ref=f65e112] [cursor=pointer]:
+            - /url: /products/2026-blue-bottle-coffee-holiday-mug
+            - generic [ref=f65e113]:
+              - strong [ref=f65e114]: 홀리데이 머그
+              - paragraph [ref=f65e115]: 마츠 그린 컬러가 더해진 시즌 머그
+            - img "홀리데이 머그" [ref=f65e117]
+        - group "3 / 7" [ref=f65e118]:
+          - link [ref=f65e121] [cursor=pointer]:
+            - /url: /products/2026-blue-bottle-coffee-holiday-carter-move-mug
+            - generic [ref=f65e122]:
+              - strong [ref=f65e123]: 카터 무브 머그
+              - paragraph [ref=f65e124]: 겨울빛을 머금은 스모크 그린 텀블러
+            - img "카터 무브 머그" [ref=f65e126]
+        - group "4 / 7" [ref=f65e127]:
+          - link [ref=f65e130] [cursor=pointer]:
+            - /url: /products/craft-instant-coffee-espresso-66g
+            - generic [ref=f65e131]:
+              - strong [ref=f65e132]: 크래프트 인스턴트 커피
+              - paragraph [ref=f65e133]: 스푼 하나로 즐기는 카페 퀄리티의 커피
+            - img "크래프트 인스턴트 커피" [ref=f65e135]
+        - group "5 / 7" [ref=f65e136]:
+          - link [ref=f65e139] [cursor=pointer]:
+            - /url: /products/day-off-tumbler
+            - generic [ref=f65e140]:
+              - strong [ref=f65e141]: 데이오프 텀블러
+              - paragraph [ref=f65e142]: 미니멀한 디자인과 실용적인 기능
+            - img "데이오프 텀블러" [ref=f65e144]
+        - group "6 / 7" [ref=f65e145]:
+          - link [ref=f65e148] [cursor=pointer]:
+            - /url: /products/bella-donovan
+            - generic [ref=f65e149]:
+              - strong [ref=f65e150]: 벨라 도노반
+              - paragraph [ref=f65e151]: 블루보틀 시그니처 블렌드
+            - img "벨라 도노반" [ref=f65e153]
+        - group "7 / 7" [ref=f65e154]:
+          - link [ref=f65e157] [cursor=pointer]:
+            - /url: /products/essentialist-mug-300ml
+            - generic [ref=f65e158]:
+              - strong [ref=f65e159]: 에센셜리스트 머그
+              - paragraph [ref=f65e160]: 유니크한 디자인의 아이코닉 머그
+            - img "에센셜리스트 머그" [ref=f65e162]
+      - button "Next slide" [ref=f65e163] [cursor=pointer]
+    - generic [ref=f65e171]:
+      - generic [ref=f65e172]:
+        - heading "RITUALS OF WELCOME" [level=2] [ref=f65e173]
+        - paragraph [ref=f65e174]: 홀리데이 시즌을 맞아 블루보틀과 함께 소중한 선물을 준비해보세요
+      - generic [ref=f65e175]:
+        - link "컬렉션 보기" [ref=f65e176] [cursor=pointer]:
+          - /url: /pages/2026-bluebottle-holiday-collection-campaign
+        - link "선물 추천 받기" [ref=f65e177] [cursor=pointer]:
+          - /url: https://kr.bluebottlecoffee.com/pages/2026-holiday-gift-finder
+    - generic [ref=f65e185]:
+      - heading "온라인 스토어 단독 푸어 오버 키트를 만나보세요" [level=2] [ref=f65e187]
+      - generic [ref=f65e189]:
+        - generic [ref=f65e191]:
+          - heading "커피 드리퍼" [level=2] [ref=f65e192]
+          - paragraph [ref=f65e194]: 최상의 푸어 오버를 위해 탄생한 정교한 디자인과 기능
+        - generic [ref=f65e196]:
+          - heading "커피 카라페" [level=2] [ref=f65e197]
+          - paragraph [ref=f65e199]: 드리퍼와 함께 편리하게 사용할 수 있는 디자인과 사이즈
+        - generic [ref=f65e201]:
+          - heading "커피 필터" [level=2] [ref=f65e202]
+          - paragraph [ref=f65e204]: 블루보틀의 노하우를 담은 독창적 디자인의 필터
+      - link "푸어 오버 키트 보기" [ref=f65e205] [cursor=pointer]:
+        - /url: /products/blue-bottle-pour-over-kit
+    - generic [ref=f65e213]:
+      - heading "소중한 분들을 위한 선물 세트를 만나보세요" [level=2] [ref=f65e215]
+      - generic [ref=f65e216]:
+        - generic [ref=f65e218]:
+          - heading "브렉퍼스트 세트" [level=2] [ref=f65e219]
+          - paragraph [ref=f65e221]: 아침을 위한 테이블웨어 세트
+        - generic [ref=f65e223]:
+          - heading "앳 홈 클래식 세트" [level=2] [ref=f65e224]
+          - paragraph [ref=f65e226]: 매일의 커피 리추얼을 위한 세트
+        - generic [ref=f65e228]:
+          - heading "더블월 써모 글라스 세트" [level=2] [ref=f65e229]
+          - paragraph [ref=f65e231]: 아이스 음료를 위한 유리잔 세트
+      - link "선물 세트 보기" [ref=f65e232] [cursor=pointer]:
+        - /url: /collections/gift-set
+    - generic [ref=f65e234]:
+      - generic [ref=f65e236]:
+        - generic [ref=f65e237]:
+          - group "1 / 3" [ref=f65e238]:
+            - generic [ref=f65e239]: 블루보틀 대구 신세계 팝업 카페
+          - group "2 / 3" [ref=f65e243]:
+            - generic [ref=f65e244]: 블루보틀 원그로브 카페
+          - group "3 / 3" [ref=f65e248]:
+            - generic [ref=f65e249]: 블루보틀 삼청 한옥
+        - button "Next slide" [ref=f65e253] [cursor=pointer]
+        - generic [ref=f65e256]:
+          - generic [ref=f65e257] [cursor=pointer]: "01"
+          - generic [ref=f65e258] [cursor=pointer]: "02"
+          - generic [ref=f65e259] [cursor=pointer]: "03"
+      - generic [ref=f65e260]:
+        - heading "가까운 블루보틀 카페를 확인해보세요" [level=2] [ref=f65e261]
+        - link "카페 찾기" [ref=f65e263] [cursor=pointer]:
+          - /url: /pages/cafe-list
+  - contentinfo [ref=f65e265]:
+    - generic [ref=f65e266]:
+      - generic [ref=f65e267]:
+        - generic [ref=f65e268]:
+          - heading "블루보틀 커피" [level=2] [ref=f65e269]
+          - list [ref=f65e270]:
+            - listitem [ref=f65e271]:
+              - link "카페 찾기" [ref=f65e272] [cursor=pointer]:
+                - /url: /pages/cafe-list
+            - listitem [ref=f65e273]:
+              - link "커리어" [ref=f65e274] [cursor=pointer]:
+                - /url: https://jobs.lever.co/bluebottlecoffee?location=Korea
+        - generic [ref=f65e275]:
+          - heading "알아보기" [level=2] [ref=f65e276]
+          - list [ref=f65e277]:
+            - listitem [ref=f65e278]:
+              - link "브랜드 소개" [ref=f65e279] [cursor=pointer]:
+                - /url: /pages/about-us
+            - listitem [ref=f65e280]:
+              - link "블루보틀 커피" [ref=f65e281] [cursor=pointer]:
+                - /url: /pages/our-coffee
+            - listitem [ref=f65e282]:
+              - link "지속가능성" [ref=f65e283] [cursor=pointer]:
+                - /url: /pages/blue-bottle-sustainability
+            - listitem [ref=f65e284]:
+              - link "브루잉 가이드" [ref=f65e285] [cursor=pointer]:
+                - /url: /pages/brew-guides
+            - listitem [ref=f65e286]:
+              - link "블로그" [ref=f65e287] [cursor=pointer]:
+                - /url: /pages/blog-landing
+        - generic [ref=f65e288]:
+          - heading "문의" [level=2] [ref=f65e289]
+          - list [ref=f65e290]:
+            - listitem [ref=f65e291]:
+              - link "고객 문의" [ref=f65e292] [cursor=pointer]:
+                - /url: /pages/contact
+            - listitem [ref=f65e293]:
+              - link "단체/기업 구매 문의" [ref=f65e294] [cursor=pointer]:
+                - /url: /pages/b2b-contact
+            - listitem [ref=f65e295]:
+              - link "자주 묻는 질문" [ref=f65e296] [cursor=pointer]:
+                - /url: /pages/faq
+      - generic [ref=f65e297]:
+        - generic [ref=f65e298]:
+          - heading "구독하고 최신 정보를 받아보세요." [level=2] [ref=f65e299]
+          - heading [level=2] [ref=f65e300]:
+            - paragraph [ref=f65e301]: 이메일 뉴스레터에 가입하여 독점 혜택, 블루보틀 뉴스, 이벤트, 그리고 기분 좋은 신제품 소식을 누구보다 먼저 알아보세요.
+          - generic [ref=f65e304]:
+            - textbox "이메일 주소를 입력해 주세요." [ref=f65e305]
+            - button "가입하기" [ref=f65e306] [cursor=pointer]
+          - generic [ref=f65e309]:
+            - link "개인정보 처리 방침" [ref=f65e310] [cursor=pointer]:
+              - /url: /policies/privacy-policy
+            - text: 및
+            - link "이용 약관" [ref=f65e311] [cursor=pointer]:
+              - /url: /policies/terms-of-service
+        - list [ref=f65e312]:
+          - listitem [ref=f65e313]:
+            - link "Facebook" [ref=f65e314] [cursor=pointer]:
+              - /url: https://www.facebook.com/bluebottlecoffee
+          - listitem [ref=f65e318]:
+            - link "X(Twitter)" [ref=f65e319] [cursor=pointer]:
+              - /url: https://x.com/bluebottleroast
+          - listitem [ref=f65e323]:
+            - link "Instagram" [ref=f65e324] [cursor=pointer]:
+              - /url: https://www.instagram.com/bluebottlekorea/
+          - listitem [ref=f65e328]:
+            - link "YouTube" [ref=f65e329] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCyki4e6RG84BT_xzi4oYkRw
+          - listitem [ref=f65e333]:
+            - 'link "Translation missing: ko.general.social.kakao.vimeo" [ref=f65e334] [cursor=pointer]':
+              - /url: http://pf.kakao.com/_yShcxj
+      - generic [ref=f65e366]:
+        - generic [ref=f65e367]: "상호: 블루보틀커피코리아 유한회사 I 대표자: ERIK WILLY JENKINS(에릭윌리젠킨스) I 개인정보관리책임자: ERIK WILLY JENKINS"
+        - generic [ref=f65e368]:
+          - text: "사업자등록번호: 155-81-01195 I"
+          - link "사업정보확인" [ref=f65e369] [cursor=pointer]:
+            - /url: https://www.ftc.go.kr/bizCommPop.do?wrkr_no=1558101195
+          - text: "I 통신판매업신고: 2023-서울성동-0715 I 대표번호: 1533-6906"
+        - generic [ref=f65e370]: "이메일: support_kr@bluebottlecoffee.com I 주소: 서울특별시 성동구 아차산로 7(성수동 1가) I 호스팅서비스 제공자: Shopify, Inc."
+    - generic [ref=f65e373]:
+      - list [ref=f65e374]:
+        - listitem [ref=f65e375]:
+          - link "개인정보 처리방침" [ref=f65e377] [cursor=pointer]:
+            - /url: /policies/privacy-policy
+        - listitem [ref=f65e378]:
+          - link "판매이용약관" [ref=f65e380] [cursor=pointer]:
+            - /url: /policies/terms-of-service
+        - listitem [ref=f65e381]:
+          - link "환불 정책" [ref=f65e383] [cursor=pointer]:
+            - /url: /policies/refund-policy
+      - generic [ref=f65e384]: © 2023 BLUE BOTTLE COFFEE INC., ALL RIGHTS RESERVED

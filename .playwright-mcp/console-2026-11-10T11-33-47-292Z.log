@@ -1,0 +1,14 @@
+[     697ms] [LOG] swiper-pagination-bullet @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:1
+[     697ms] [LOG] index 0 @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:1
+[     697ms] [LOG] swiper-pagination-bullet @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:1
+[     697ms] [LOG] index 1 @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:1
+[     697ms] [LOG] swiper-pagination-bullet @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:1
+[     697ms] [LOG] index 2 @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:1
+[     698ms] [LOG] {loop: true} @ https://kr.bluebottlecoffee.com/cdn/shop/t/2/assets/bbck-theme.js?v=31988092689346503921722480815:1
+[     773ms] [LOG] bootstap @ https://cdn.shopify.com/extensions/01a1ac05-1cb1-7a7e-a63c-8fdf8c5dad8b/gift-box-builder-1-514/assets/easy-bundle-min.js:1
+[     849ms] [WARNING] In a sandboxed environment, addEventListener may not behave as expected. @ https://kr.bluebottlecoffee.com/cdn/wpm/sfe0cff12w3ebd43eapaab70107m6f8ccd4dm.js:1
+[     867ms] [LOG] ChannelIO script loaded with plugin key: 4a7023e0-203e-430b-bd7e-cf76617bfc5d @ https://kr.bluebottlecoffee.com/:5557
+[     883ms] [WARNING] In a sandboxed environment, addEventListener may not behave as expected. @ https://kr.bluebottlecoffee.com/cdn/wpm/sfe0cff12w3ebd43eapaab70107m6f8ccd4dm.js:1
+[    2380ms] [INFO] pageView naver @ https://kr.bluebottlecoffee.com/web-pixels@fe0cff12w3ebd43eapaab70107m6f8ccd4d/custom/web-pixel-38568189@25/sandbox/modern/:33
+[    2381ms] [INFO] pageView @ https://kr.bluebottlecoffee.com/web-pixels@fe0cff12w3ebd43eapaab70107m6f8ccd4d/custom/web-pixel-36733181@2/sandbox/modern/:25
+[ 2519952ms] [ERROR] Failed to load resource: net::ERR_NETWORK_IO_SUSPENDED @ https://gw.channel.io/front/routes/info?channelId=174545&type=socket&subType=clientFront:1

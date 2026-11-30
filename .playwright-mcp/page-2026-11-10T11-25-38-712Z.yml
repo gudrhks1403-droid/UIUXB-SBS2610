@@ -1,0 +1,258 @@
+- generic [ref=f5e1]:
+  - generic [ref=f5e3]:
+    - generic [ref=f5e4]:
+      - generic [ref=f5e5]:
+        - paragraph [ref=f5e8]:
+          - text: The most sought-after seasonal offerings have arrived |
+          - link:
+            - /url: https://bluebottlecoffee.com/us/eng/product/notes-in-repose-vinyl
+          - link "Shop the Holiday Collection now" [ref=f5e9] [cursor=pointer]:
+            - /url: https://bluebottlecoffee.com/us/eng/shop/holiday-collection
+        - generic [ref=f5e11]:
+          - img "Flag of United States" [ref=f5e14]
+          - generic [ref=f5e28]:
+            - generic [ref=f5e29]: Country Selector
+            - combobox "Country Selector" [active] [ref=f5e33] [cursor=pointer]:
+              - option "United States" [selected]: us
+              - option "Canada": ca
+              - option "Japan": jp
+              - option "Korea": kr
+      - navigation [ref=f5e34]:
+        - link "Skip to content" [ref=f5e35] [cursor=pointer]:
+          - /url: "#main"
+        - generic [ref=f5e36]:
+          - list [ref=f5e37]:
+            - listitem [ref=f5e38]:
+              - button [ref=f5e39] [cursor=pointer]:
+                - paragraph [ref=f5e40]: SHOP
+            - listitem [ref=f5e41]:
+              - link [ref=f5e42] [cursor=pointer]:
+                - /url: /us/eng/shop/best-sellers
+                - paragraph [ref=f5e43]: BEST SELLERS
+            - listitem [ref=f5e44]:
+              - link [ref=f5e45] [cursor=pointer]:
+                - /url: /us/eng/subscriptions
+                - paragraph [ref=f5e46]: SUBSCRIPTIONS
+            - listitem [ref=f5e47]:
+              - button [ref=f5e48] [cursor=pointer]:
+                - paragraph [ref=f5e49]: VISIT US & LEARN
+          - link "Go to Blue Bottle home page" [ref=f5e51] [cursor=pointer]:
+            - /url: /us/eng
+          - generic [ref=f5e55]:
+            - button "Open product search panel" [ref=f5e56] [cursor=pointer]
+            - button "Open account panel" [ref=f5e61] [cursor=pointer]
+            - 'button "Open cart panel, items in cart: 0" [ref=f5e66] [cursor=pointer]':
+              - img [ref=f5e68]: "0"
+    - main [ref=f5e72]:
+      - generic [ref=f5e73]:
+        - generic [ref=f5e76]:
+          - generic [ref=f5e77]:
+            - figure:
+              - img "Coffee in glasses with ice" [ref=f5e78]
+          - generic [ref=f5e79]:
+            - generic [ref=f5e81]:
+              - 'heading "404: Page Not Found" [level=1] [ref=f5e82]'
+              - paragraph [ref=f5e83]: You are trying to reach a page that doesn't exist, or a page of a sold out product
+            - generic [ref=f5e84]:
+              - link "Shop Coffee" [ref=f5e86] [cursor=pointer]:
+                - /url: /us/eng/shop/coffee
+              - link "Visit a Cafe" [ref=f5e88] [cursor=pointer]:
+                - /url: /us/eng/cafes
+        - list:
+          - listitem:
+            - img "Coffee in glasses with ice"
+      - region "Our Best Sellers" [ref=f5e90]:
+        - heading "Our Best Sellers" [level=2] [ref=f5e92]
+        - generic [ref=f5e93]:
+          - button "previous slide" [ref=f5e95] [cursor=pointer]
+          - button "next slide" [ref=f5e100] [cursor=pointer]
+          - list "Our Best Sellers" [ref=f5e104]:
+            - listitem "1 of 5" [ref=f5e105]:
+              - generic [ref=f5e106]:
+                - link "Best Seller Hayes Valley Espresso regular price $22 discounted price $19.58 Baking Chocolate, Orange Zest, Brown Sugar Dark Roast" [ref=f5e107] [cursor=pointer]:
+                  - /url: /us/eng/product/hayes-valley-espresso?a_oID=hayes-valley-espresso
+                  - generic [ref=f5e108]: Best Seller
+                  - figure [ref=f5e111]
+                  - generic [ref=f5e115]:
+                    - generic [ref=f5e116]:
+                      - heading "Hayes Valley Espresso" [level=3] [ref=f5e117]
+                      - generic [ref=f5e118]:
+                        - generic [ref=f5e119]: regular price
+                        - text: $22
+                        - generic [ref=f5e120]: discounted price
+                        - text: $19.58
+                    - generic [ref=f5e121]: Baking Chocolate, Orange Zest, Brown Sugar
+                    - paragraph [ref=f5e122]: Dark Roast
+                - button "Add to Cart Hayes Valley Espresso" [ref=f5e123] [cursor=pointer]: Add to Cart
+            - listitem "2 of 5" [ref=f5e125]:
+              - generic [ref=f5e126]:
+                - link "Best Seller Craft Instant Espresso regular price $28 discounted price $24.92 Dark Chocolate, Molasses, Toasted Malt Cafe-Quality Espresso at Home" [ref=f5e127] [cursor=pointer]:
+                  - /url: /us/eng/product/craft-instant-coffee-bold?a_oID=craft-instant-coffee-bold
+                  - generic [ref=f5e128]: Best Seller
+                  - figure [ref=f5e131]
+                  - generic [ref=f5e135]:
+                    - generic [ref=f5e136]:
+                      - heading "Craft Instant Espresso" [level=3] [ref=f5e137]
+                      - generic [ref=f5e138]:
+                        - generic [ref=f5e139]: regular price
+                        - text: $28
+                        - generic [ref=f5e140]: discounted price
+                        - text: $24.92
+                    - generic [ref=f5e141]: Dark Chocolate, Molasses, Toasted Malt
+                    - paragraph [ref=f5e142]: Cafe-Quality Espresso at Home
+                - button "Add to Cart Craft Instant Espresso" [ref=f5e143] [cursor=pointer]: Add to Cart
+            - listitem "3 of 5" [ref=f5e145]:
+              - generic [ref=f5e146]:
+                - link "Best Seller Craft Matcha $35 Verdant, Smooth, Vibrant Cafe-Quality Matcha at Home" [ref=f5e147] [cursor=pointer]:
+                  - /url: /us/eng/product/craft-matcha?a_oID=craft-matcha
+                  - generic [ref=f5e148]: Best Seller
+                  - figure [ref=f5e151]
+                  - generic [ref=f5e155]:
+                    - generic [ref=f5e156]:
+                      - heading "Craft Matcha" [level=3] [ref=f5e157]
+                      - generic [ref=f5e158]: $35
+                    - generic [ref=f5e159]: Verdant, Smooth, Vibrant
+                    - paragraph [ref=f5e160]: Cafe-Quality Matcha at Home
+                - button "Add to Cart Craft Matcha" [ref=f5e161] [cursor=pointer]: Add to Cart
+            - listitem "4 of 5" [ref=f5e163]:
+              - generic [ref=f5e164]:
+                - link "Best Seller Three Africas $23 Golden Raisin, Winey Blueberry, Lemon Zest Medium Roast" [ref=f5e165] [cursor=pointer]:
+                  - /url: /us/eng/product/three-africas?a_oID=three-africas
+                  - generic [ref=f5e166]: Best Seller
+                  - figure [ref=f5e169]
+                  - generic [ref=f5e173]:
+                    - generic [ref=f5e174]:
+                      - heading "Three Africas" [level=3] [ref=f5e175]
+                      - generic [ref=f5e176]: $23
+                    - generic [ref=f5e177]: Golden Raisin, Winey Blueberry, Lemon Zest
+                    - paragraph [ref=f5e178]: Medium Roast
+                - button "Add to Cart Three Africas" [ref=f5e179] [cursor=pointer]: Add to Cart
+            - listitem "5 of 5" [ref=f5e181]:
+              - generic [ref=f5e182]:
+                - link "Best Seller Single Origin Assortment $27 Featuring Innovative Producers From Around the World Rotating Coffee Subscription" [ref=f5e183] [cursor=pointer]:
+                  - /url: /us/eng/product/single-origin-assortment?a_oID=single-origin-assortment
+                  - generic [ref=f5e184]: Best Seller
+                  - figure [ref=f5e187]
+                  - generic [ref=f5e191]:
+                    - generic [ref=f5e192]:
+                      - heading "Single Origin Assortment" [level=3] [ref=f5e193]
+                      - generic [ref=f5e194]: $27
+                    - generic [ref=f5e195]: Featuring Innovative Producers From Around the World
+                    - paragraph [ref=f5e196]: Rotating Coffee Subscription
+                - button "Subscribe Single Origin Assortment" [ref=f5e197] [cursor=pointer]: Subscribe
+      - button "Back to top" [ref=f5e199] [cursor=pointer]
+    - contentinfo [ref=f5e203]:
+      - heading [level=2] [ref=f5e204]:
+        - img "Blue Bottle Coffee" [ref=f5e206]
+      - generic [ref=f5e226]:
+        - list [ref=f5e227]:
+          - listitem [ref=f5e228]:
+            - generic [ref=f5e229]:
+              - heading "COMPANY" [level=3] [ref=f5e230]
+              - list [ref=f5e231]:
+                - listitem [ref=f5e232]:
+                  - link "Locations" [ref=f5e234] [cursor=pointer]:
+                    - /url: /us/eng/cafes
+                - listitem [ref=f5e235]:
+                  - link "Careers" [ref=f5e237] [cursor=pointer]:
+                    - /url: /us/eng/careers
+                - listitem [ref=f5e238]:
+                  - link "Accessibility" [ref=f5e240] [cursor=pointer]:
+                    - /url: /us/eng/accessibility
+          - listitem [ref=f5e241]:
+            - generic [ref=f5e242]:
+              - heading "LEARN" [level=3] [ref=f5e243]
+              - list [ref=f5e244]:
+                - listitem [ref=f5e245]:
+                  - link "Brew Guides" [ref=f5e247] [cursor=pointer]:
+                    - /url: /us/eng/brew-guides
+                - listitem [ref=f5e248]:
+                  - link "Our Brand" [ref=f5e250] [cursor=pointer]:
+                    - /url: /us/eng/our-story
+                - listitem [ref=f5e251]:
+                  - link "Our Coffee" [ref=f5e253] [cursor=pointer]:
+                    - /url: /us/eng/our-coffee
+                - listitem [ref=f5e254]:
+                  - link "Sustainability" [ref=f5e256] [cursor=pointer]:
+                    - /url: /us/eng/blue-bottle-sustainability
+                - listitem [ref=f5e257]:
+                  - generic [ref=f5e258]:
+                    - link "Virtual Classes" [ref=f5e259] [cursor=pointer]:
+                      - /url: https://classes.bluebottlecoffee.com/
+                    - img "Opens an external website" [ref=f5e260]
+                - listitem [ref=f5e262]:
+                  - link "Blue Bottle Studio" [ref=f5e264] [cursor=pointer]:
+                    - /url: /us/eng/blue-bottle-studio
+                - listitem [ref=f5e265]:
+                  - link "Find Blue Bottle in Store" [ref=f5e267] [cursor=pointer]:
+                    - /url: /us/eng/where-to-buy-blue-bottle-coffee
+          - listitem [ref=f5e268]:
+            - generic [ref=f5e269]:
+              - heading "MORE" [level=3] [ref=f5e270]
+              - list [ref=f5e271]:
+                - listitem [ref=f5e272]:
+                  - generic [ref=f5e273]:
+                    - link "Contact Us" [ref=f5e274] [cursor=pointer]:
+                      - /url: https://support.bluebottlecoffee.com/hc/en-us/requests/new
+                    - img "Opens an external website" [ref=f5e275]
+                - listitem [ref=f5e277]:
+                  - generic [ref=f5e278]:
+                    - link "Help Center" [ref=f5e279] [cursor=pointer]:
+                      - /url: https://support.bluebottlecoffee.com/hc/en-us
+                    - img "Opens an external website" [ref=f5e280]
+                - listitem [ref=f5e282]:
+                  - link "FAQs" [ref=f5e284] [cursor=pointer]:
+                    - /url: /us/eng/FAQ
+                - listitem [ref=f5e285]:
+                  - link "Gift Cards" [ref=f5e287] [cursor=pointer]:
+                    - /url: /us/eng/product/online-gift-card
+                - listitem [ref=f5e288]:
+                  - link "Gift Subscriptions" [ref=f5e290] [cursor=pointer]:
+                    - /url: /us/eng/subscriptions/gift-subscriptions
+        - generic [ref=f5e291]:
+          - form "Subscribe and Stay Updated" [ref=f5e292]:
+            - heading "Subscribe and Stay Updated" [level=3] [ref=f5e293]
+            - generic: Enter your email address
+            - paragraph [ref=f5e295]: Join our email newsletter for exclusive offers, Blue Bottle news, events, and first access to our most exciting releases. Plus, get complimentary shipping on your first purchase when you sign up.
+            - generic [ref=f5e296]:
+              - textbox "Enter your email address" [ref=f5e297]
+              - button "sign up" [ref=f5e298] [cursor=pointer]
+          - link "Privacy Policy & Terms" [ref=f5e303] [cursor=pointer]:
+            - /url: /us/eng/privacy
+          - list [ref=f5e304]:
+            - listitem [ref=f5e305]:
+              - link [ref=f5e306] [cursor=pointer]:
+                - /url: https://www.facebook.com/bluebottlecoffee
+                - img "Go to Blue Bottle Facebook" [ref=f5e308]
+            - listitem [ref=f5e310]:
+              - link [ref=f5e311] [cursor=pointer]:
+                - /url: https://www.twitter.com/bluebottleroast
+                - img "Go to Blue Bottle Twitter" [ref=f5e313]
+            - listitem [ref=f5e315]:
+              - link [ref=f5e316] [cursor=pointer]:
+                - /url: https://www.instagram.com/bluebottle
+                - img "Go to Blue Bottle Instagram" [ref=f5e318]
+            - listitem [ref=f5e321]:
+              - link [ref=f5e322] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCyki4e6RG84BT_xzi4oYkRw
+                - img "Go to Blue Bottle Youtube" [ref=f5e324]
+      - generic [ref=f5e327]:
+        - list [ref=f5e329]:
+          - listitem [ref=f5e330]:
+            - link "Terms of Use" [ref=f5e332] [cursor=pointer]:
+              - /url: /us/eng/terms-of-use
+          - listitem [ref=f5e333]:
+            - link "Privacy Policy" [ref=f5e335] [cursor=pointer]:
+              - /url: /us/eng/privacy
+          - listitem [ref=f5e336]:
+            - link "Notice at Collection" [ref=f5e338] [cursor=pointer]:
+              - /url: /us/eng/notice/notice-at-collection
+          - listitem [ref=f5e339]:
+            - link "Your Privacy Choices" [ref=f5e341] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=f5e355]: © 2026 Blue Bottle Coffee
+  - alert [ref=f5e356]
+  - generic [ref=f5e357] [cursor=pointer]:
+    - button "Cookies Settings" [ref=f5e359]
+    - button [aria-hidden] [ref=f5e361]
+    - text: Cookies Settings
