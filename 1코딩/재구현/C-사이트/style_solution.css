@@ -1,3 +1,9 @@
+/* ============================================================
+   공통 코드: 1코딩/모나미/index.html · style.css 기준
+   모나미에 등장한 CSS 속성만 사용합니다.
+   세로 배치는 기본 블록 흐름, 가로 배치는 display:flex로 구성합니다.
+   글꼴·이미지는 같은 정답 폴더의 로컬 파일을 참조합니다.
+============================================================ */
 @font-face {
   font-family: 'Pretendard';
   src: url('../font/Pretendard-Regular.woff2') format('woff2');
@@ -48,6 +54,9 @@ img {
   display: block;
   background-color: transparent;
 }
+/* 모나미의 .con: 콘텐츠 너비와 가운데 배치, 기본 가로 배치를 담당합니다.
+   내용 1400px + 좌우 padding 각 20px = 바깥 너비 1440px입니다.
+   원본과 정답은 1600px PC 화면에서 비교합니다. */
 .con {
   width: 1400px;
   padding-left: 20px;
@@ -57,6 +66,7 @@ img {
   display: flex;
 }
 
+/* BBC-01 시작 — 상단: 모나미 topbar-con의 양끝 정렬과 로고·메뉴·아이콘 묶음 */
 
 .announcement {
   height:28px;
@@ -103,7 +113,9 @@ img {
   height:24px;
 }
 
+/* BBC-01 끝 */
 
+/* BBC-02 시작 — 메인비주얼: 사진과 문구를 가로로 나누는 중첩 Flexbox */
 
 .hero {
   background-color:#e8e3da;
@@ -144,7 +156,9 @@ img {
   color:#00a1df;
 }
 
+/* BBC-02 끝 */
 
+/* BBC-03 시작 — 새로운컬렉션: 같은 너비의 이미지 카드 3개와 제목·설명의 기본 블록 배치 */
 
 .collection {
   padding:72px 0;
@@ -166,6 +180,7 @@ img {
   font-size:11px;
   color:#777777;
 }
+/* 450px × 3장 + 간격 25px × 2곳 = 1400px입니다. */
 .collection-row {
   display:flex;
   gap:25px;
@@ -185,7 +200,9 @@ img {
   color:#777777;
 }
 
+/* BBC-03 끝 */
 
+/* BBC-04 시작 — 인기상품: 반복되는 카드 구조와 4칸 너비·간격 계산 */
 
 .popular {
   padding:0 0 80px;
@@ -207,6 +224,7 @@ img {
   font-size:12px;
   border-bottom:1px solid #777777;
 }
+/* 335px × 4장 + 간격 20px × 3곳 = 1400px입니다. */
 .popular-row {
   display:flex;
   gap:20px;
@@ -227,7 +245,9 @@ img {
   font-size:15px;
 }
 
+/* BBC-04 끝 */
 
+/* BBC-05 시작 — 하사미머그소개: 840px 사진과 560px 설명 칸의 가로 배치 */
 
 .hasami {
   padding:0 0 80px;
@@ -261,7 +281,9 @@ img {
   margin:30px 0 0;
 }
 
+/* BBC-05 끝 */
 
+/* BBC-06 시작 — 푸어오버키트: 위쪽 2칸 배치와 아래쪽 3칸 배치를 구분하는 부모·자식 구조 */
 
 .kit {
   padding:0 0 80px;
@@ -317,7 +339,9 @@ img {
   color:#777777;
 }
 
+/* BBC-06 끝 */
 
+/* BBC-07 시작 — 선물세트: 설명 칸 안에서 제목·소개 묶음을 반복하는 기본 블록 흐름 */
 
 .gift {
   padding:0 0 80px;
@@ -372,7 +396,9 @@ img {
   font-size:13px;
 }
 
+/* BBC-07 끝 */
 
+/* BBC-08 시작 — 카페안내: 원본 비율을 유지하는 가로 사진과 같은 너비의 3칸 카드 */
 
 .cafes {
   padding:0 0 88px;
@@ -412,3 +438,7 @@ img {
   font-size:12px;
   border-bottom:1px solid #777777;
 }
+
+/* BBC-08 끝 */
+
+/* BBC-09 시작 — 푸터: 메뉴 3개 묶음과 안내 칸, 회사 정보의 위아래 구분 */
