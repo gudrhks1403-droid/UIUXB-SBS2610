@@ -33,6 +33,7 @@
       coverMaskReveal();
       profileSequence();
       if (context.conditions.isDesktop) worksSlide();
+      footerSequence(); // 가로스크롤(pin) 뒤에 만들어야 푸터 위치가 정확히 계산됨
     });
 
     /* 이미지 로드 후 위치 재계산 */
@@ -60,19 +61,28 @@
         0
       );
 
-    // 이미지가 준비된 뒤 리빌 시작
-    if ($img[0].complete && $img[0].naturalWidth) {
-      tl.play();
+    // 로딩 화면의 빛이 퍼지기 시작하고(loader:reveal) + 이미지가 준비된 뒤 리빌 시작
+    function playWhenImageReady() {
+      if ($img[0].complete && $img[0].naturalWidth) {
+        tl.play();
+      } else {
+        $img.one('load error', function () { tl.play(); });
+      }
+    }
+
+    var hasLoader = document.querySelector('.v2-loader');
+    if (!hasLoader || root.classList.contains('is-revealed')) {
+      playWhenImageReady();
     } else {
-      $img.one('load error', function () { tl.play(); });
+      document.addEventListener('loader:reveal', playWhenImageReady, { once: true });
     }
   }
 
   /* ---------------------------------------------------------
      2. 프로필 — 순차등장
-        카드 배경 → 사진 → 이름 → 문장 → 연락처
-        → EDUCATION → CERTIFICATION → EXTERNAL ACTIVITIES
-        → SKILLS 제목 → 툴 로고 → 스킬 칩
+        카드 배경 → 사진 → 이름 → 문장
+        → Bento 타일 : EDUCATION → CERTIFICATION → PHONE → E-MAIL
+        → EXTERNAL ACTIVITIES → SKILLS
      --------------------------------------------------------- */
   function profileSequence() {
     // 등장 순서 (DOM 순서가 아닌 이 목록 순서대로)
@@ -81,13 +91,13 @@
       '.v2-side__photo',
       '.v2-side__name',
       '.v2-slogan',
-      '.v2-contact',
+      // Bento 타일 : 그리드 배치 순서대로
       '.v2-edu',
       '.v2-cert',
+      '.v2-phone',
+      '.v2-mail',
       '.v2-ext',
-      '.v2-skills .v2-block__title',
-      '.v2-skills__tools',
-      '.v2-skills__chips li'
+      '.v2-skills'
     ];
 
     var order = [];
@@ -106,6 +116,40 @@
         scrollTrigger: {
           trigger: '.v2-profile',
           start: 'top 65%',
+          once: true
+        }
+      }
+    );
+  }
+
+  /* ---------------------------------------------------------
+     2-1. 마무리(마지막 페이지) — 순차등장
+          카드 배경 → 배경 질감 → 강조 문장 → 이름 문장
+     --------------------------------------------------------- */
+  function footerSequence() {
+    var sequence = [
+      '.v2-footer__card',
+      '.v2-footer__bg',
+      '.v2-footer__strong',
+      '.v2-footer__light'
+    ];
+
+    var order = [];
+    $.each(sequence, function (_, sel) {
+      $(sel).each(function () { order.push(this); });
+    });
+
+    gsap.fromTo(order,
+      { autoAlpha: 0, y: 40 },
+      {
+        autoAlpha: 1,
+        y: 0,
+        duration: 0.8,
+        ease: 'power3.out',
+        stagger: 0.2,
+        scrollTrigger: {
+          trigger: '.v2-footer',
+          start: 'top 85%', // 페이지 맨 끝이라 너무 늦게 시작하면 안 보일 수 있음
           once: true
         }
       }
