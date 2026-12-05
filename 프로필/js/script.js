@@ -8,12 +8,15 @@ $(document).ready(function() {
     });
 
 
+    let count = 0;
+
     $(".popup-img").click(function() {
         if (count % 2 == 0) {
             $(".v2-img-box").addClass("active");
         }
         else {
-            $().메서드();
+            $(".v2-img-box").removeClass("active");
         }
+        count++;
     });
 });
