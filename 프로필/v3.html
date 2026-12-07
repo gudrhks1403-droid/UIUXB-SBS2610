@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio 2026 | KIM HYEONG GWAN</title>
+  <script>
+    (function () {
+      var r = document.documentElement;
+      r.classList.add('js', 'is-loading');
+      // 안전장치 : 스크립트가 실패해도 15초 뒤에는 로딩 화면을 걷어냄
+      setTimeout(function () {
+        if (!r.classList.contains('is-loaded')) {
+          r.classList.add('is-revealed', 'is-loaded');
+          r.classList.remove('is-loading');
+          document.dispatchEvent(new CustomEvent('loader:reveal'));
+        }
+      }, 15000);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300&family=Noto+Sans+KR:wght@400;500;700&family=Space+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/v3.css">
+</head>
+<body>
+
+  <!-- 로딩 화면 : 일상의 리듬 → 하나의 빛 → 새로운 세계 (Figma 239:50, v2 와 동일 · js/loader.js) -->
+  <div class="v2-loader" role="status" aria-label="포트폴리오를 불러오는 중">
+    <svg class="v2-loader__stage" viewBox="0 0 1920 950" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <radialGradient id="loaderStar">
+          <stop offset="0" stop-color="#fff8db"/>
+          <stop offset="0.18" stop-color="#ffd84d" stop-opacity="0.9"/>
+          <stop offset="1" stop-color="#ffd84d" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="loaderTrail" gradientUnits="userSpaceOnUse" x1="560" y1="735" x2="1480" y2="311">
+          <stop offset="0" stop-color="#58c8f5" stop-opacity="0"/>
+          <stop offset="0.65" stop-color="#ffd84d"/>
+          <stop offset="1" stop-color="#fff7da"/>
+        </linearGradient>
+      </defs>
+      <path class="v2-loader__trail" pathLength="1" d="M560 735 C800 485 1106.7 343.7 1480 311" stroke="url(#loaderTrail)" stroke-width="16" opacity="0.12"/>
+      <path class="v2-loader__trail" pathLength="1" d="M560 735 C800 485 1106.7 343.7 1480 311" stroke="url(#loaderTrail)" stroke-width="6"/>
+      <path class="v2-loader__trail" pathLength="1" d="M560 735 C800 485 1106.7 343.7 1480 311" stroke="#fff3bd" stroke-opacity="0.7" stroke-width="2"/>
+      <g class="v2-loader__lines"></g>
+      <g class="v2-loader__dots"></g>
+      <circle class="v2-loader__core" cx="960" cy="475" r="0" fill="url(#loaderStar)" opacity="0"/>
+    </svg>
+    <button type="button" class="v2-loader__skip">SKIP</button>
+  </div>
+
+  <!-- 시안3 : 01 MAIN / 시각적 밀도 완화 (253:127) -->
+  <section class="v3-main" aria-label="포트폴리오 표지">
+    <div class="grid v3-main__inner">
+      <div class="v3-main__bg" aria-hidden="true">
+        <img src="image/main-v3-bg.png" width="958" height="639" alt="">
+      </div>
+      <div class="v3-main__text">
+        <p class="v3-label v3-main__label">2026 / PERSONAL PORTFOLIO</p>
+        <h1 class="v3-main__title">PORTFOLIO</h1>
+        <p class="v3-main__sub">UI/UX &amp; VISUAL DESIGN</p>
+        <span class="v3-main__lines" aria-hidden="true"><i></i><i></i><i></i></span>
+        <p class="v3-main__name">김형관</p>
+        <p class="v3-main__slogan">From Rhythm to Infinity.</p>
+      </div>
+      <a class="v3-main__scroll" href="#profile">SCROLL TO EXPLORE&nbsp;&nbsp;↓</a>
+    </div>
+  </section>
+
+  <!-- 시안3 : 02 PROFILE / 정보 위계 개선 (253:140) -->
+  <section class="v3-profile" id="profile">
+    <div class="grid">
+      <p class="v3-label">01 / ABOUT ME</p>
+      <h2 class="v3-profile__title">꾸준함에서 시작되는 성장</h2>
+
+      <div class="v3-profile__body">
+        <aside class="v3-side">
+          <figure class="v3-side__photo">
+            <img src="image/khk.png" width="1086" height="1448" alt="김형관 프로필 사진">
+          </figure>
+          <p class="v3-side__en">KIM HYEONG GWAN</p>
+          <p class="v3-side__role">UI/UX · VISUAL DESIGN</p>
+        </aside>
+
+        <div class="v3-cards">
+          <div class="v3-card v3-edu">
+            <h3 class="v3-label">EDUCATION</h3>
+            <p class="v3-card__main">AI 기반 UI/UX 웹디자인 및<br>웹퍼블리셔 양성과정 학습 중</p>
+            <p class="v3-card__sub">학력 및 교육 이력 추가 예정</p>
+          </div>
+
+          <div class="v3-card v3-cert">
+            <h3 class="v3-label is-gray">CERTIFICATION</h3>
+            <p class="v3-card__main is-20">자격증명 / 취득일 / 발급기관</p>
+            <p class="v3-card__sub is-18">실제 취득 정보 입력 예정</p>
+          </div>
+
+          <div class="v3-card v3-exp">
+            <h3 class="v3-label is-gray">PROJECT EXPERIENCE</h3>
+            <p class="v3-card__main is-21">FAC 브랜드 기획 및 UI/UX 설계</p>
+            <p class="v3-card__sub">시장조사 · IA · User Flow · 와이어프레임</p>
+          </div>
+
+          <div class="v3-card v3-skills">
+            <h3 class="v3-label">DESIGN &amp; PUBLISHING</h3>
+            <ul class="v3-chips">
+              <li>Ps</li>
+              <li>Ai</li>
+              <li>Pr</li>
+              <li>Ae</li>
+              <li>Figma</li>
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+          </div>
+
+          <div class="v3-card v3-contact">
+            <h3 class="v3-label is-gray">CONTACT</h3>
+            <p class="v3-contact__key">E-mail / 연락처</p>
+            <p class="v3-contact__value">실제 공개할 연락 정보 입력 예정</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 시안3 : 03 SELECTED WORKS / 목록 (253:181) -->
+  <section class="v3-works" aria-label="작업물">
+    <div class="grid">
+      <p class="v3-label">02 / SELECTED WORKS</p>
+      <h2 class="v3-works__title">PROJECTS</h2>
+      <p class="v3-works__desc">결과물과 함께 기획·설계·구현 과정을 보여주는 작업 목록</p>
+
+      <ul class="v3-works__list">
+        <li class="v3-work" data-no="01" data-img="image/work-v4-01.jpg">
+          <div class="v3-work__thumb">
+            <img src="image/work-v4-01.jpg" width="4096" height="2731" alt="책상 위 레트로 모니터 목업" loading="lazy">
+          </div>
+          <div class="v3-work__body">
+            <p class="v3-label is-gray">01 / WEB</p>
+            <h3 class="v3-work__name">프로젝트 01</h3>
+            <p class="v3-work__txt">웹 디자인 / 퍼블리싱 · 역할 확인 후 기입</p>
+            <p class="v3-work__txt">기획 및 제작 과정 확인</p>
+            <div class="v3-work__btns">
+              <a class="v3-btn" href="#">WEBSITE</a>
+              <button type="button" class="v3-btn is-dark v3-open">PROCESS</button>
+              <a class="v3-btn is-pdf" href="#">PDF</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="v3-work" data-no="02" data-img="image/work-v4-02.jpg">
+          <div class="v3-work__thumb">
+            <img src="image/work-v4-02.jpg" width="4096" height="2458" alt="손에 든 스마트폰과 SNS 아이콘 목업" loading="lazy">
+          </div>
+          <div class="v3-work__body">
+            <p class="v3-label is-gray">02 / MOBILE</p>
+            <h3 class="v3-work__name">프로젝트 02</h3>
+            <p class="v3-work__txt">모바일 UI 디자인 · 역할 확인 후 기입</p>
+            <p class="v3-work__txt">기획 및 제작 과정 확인</p>
+            <div class="v3-work__btns">
+              <a class="v3-btn" href="#">WEBSITE</a>
+              <button type="button" class="v3-btn is-dark v3-open">PROCESS</button>
+              <a class="v3-btn is-pdf" href="#">PDF</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="v3-work" data-no="03" data-img="image/work-v4-03.jpg">
+          <div class="v3-work__thumb">
+            <img src="image/work-v4-03.jpg" width="4096" height="2731" alt="레트로 컴퓨터와 키보드 목업" loading="lazy">
+          </div>
+          <div class="v3-work__body">
+            <p class="v3-label is-gray">03 / WEB</p>
+            <h3 class="v3-work__name">프로젝트 03</h3>
+            <p class="v3-work__txt">웹 디자인 / 퍼블리싱 · 역할 확인 후 기입</p>
+            <p class="v3-work__txt">기획 및 제작 과정 확인</p>
+            <div class="v3-work__btns">
+              <a class="v3-btn" href="#">WEBSITE</a>
+              <button type="button" class="v3-btn is-dark v3-open">PROCESS</button>
+              <a class="v3-btn is-pdf" href="#">PDF</a>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 시안3 : 04 ENDING (253:221) -->
+  <footer class="v3-ending">
+    <div class="grid">
+      <p class="v3-label is-sky">03 / NEXT CHAPTER</p>
+      <p class="v3-ending__title">From Rhythm to Infinity.</p>
+      <p class="v3-ending__desc">꾸준한 일상에서 쌓아온 에너지로 디자인의 가능성을 확장합니다.</p>
+      <span class="v3-ending__line" aria-hidden="true"></span>
+    </div>
+  </footer>
+
+  <!-- 시안3 : 프로젝트 상세 (253:239) — PROCESS 버튼으로 열림 -->
+  <div class="v3-detail" role="dialog" aria-modal="true" aria-labelledby="v3-detail-title" hidden>
+    <div class="grid v3-detail__inner">
+      <div class="v3-detail__head">
+        <div>
+          <p class="v3-label">PROJECT / <span class="v3-detail__no">01</span></p>
+          <h2 class="v3-detail__title" id="v3-detail-title">프로젝트 상세</h2>
+        </div>
+        <button type="button" class="v3-detail__close" aria-label="상세 닫기">×</button>
+      </div>
+
+      <div class="v3-detail__body">
+        <figure class="v3-detail__img">
+          <img src="image/work-v4-01.jpg" alt="프로젝트 목업">
+        </figure>
+        <div class="v3-detail__info">
+          <p class="v3-label">PROJECT OVERVIEW</p>
+          <h3 class="v3-detail__name">프로젝트명 · 작업 기간</h3>
+          <p class="v3-detail__sub">실제 프로젝트 정보 입력 예정</p>
+          <ol class="v3-detail__list">
+            <li><span>01</span>문제 정의 및 목적</li>
+            <li><span>02</span>담당 역할 및 기여</li>
+            <li><span>03</span>조사 · 설계 · 구현 과정</li>
+            <li><span>04</span>결과물 및 개선점</li>
+          </ol>
+        </div>
+      </div>
+      <p class="v3-detail__note">※ 상세 정보는 실제 프로젝트 자료 확인 후 입력</p>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/loader.js"></script>
+  <script src="js/v3.js"></script>
+</body>
+</html>
