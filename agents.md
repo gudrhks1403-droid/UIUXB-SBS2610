@@ -37,7 +37,7 @@ https://www.gdweb.co.kr/sub/view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agn
 | `2027년 웹디자인 트렌드 조사결과.md` | 사이트 분석 + 전문 기록 종합. **원문 확인 18건 기준으로 수정 · 검수 완료** — 최종 판정은 **4-5** (4-4 예비 판정은 기록용으로 남김), 4-2에 "원문 확인" 열, 5장에 "원문 확인 후" 열, 7장에 "확인 기준" 열 · 목록 · 탐색 · 상품 상세 행 추가 | 커밋됨 (`bb3baec`) |
 | `보완 결과.md` | 위 조사결과 문서의 1차 검수 · 보완 기록 (원문 정독 **전** 예비 판정 시점 — 2차 수정 내용은 아직 반영 안 됨) | 커밋됨 |
 
-> 작업 브랜치 `research/2027-trend-handoff` (원격 푸시됨). 다른 컴퓨터에서는 `git checkout research/2027-trend-handoff` → `git pull` 후 작업.
+> 모든 작업은 **`main`에 합쳐 푸시됨** (2026.12.07). 다른 컴퓨터에서는 `git checkout main` → `git pull` 후 작업. (작업용 브랜치 `research/2027-trend-handoff`는 원격에 남아 있음)
 
 ### 3. 피그마 보드
 
